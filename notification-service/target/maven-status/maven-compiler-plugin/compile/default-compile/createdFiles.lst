@@ -1,0 +1,10 @@
+com/notification/service/service/TemplateService.class
+com/notification/producer/dto/NotificationEventRequest.class
+com/notification/service/model/EventProcessingStatus.class
+com/notification/service/service/NotificationProcessingService.class
+com/notification/service/model/UserPreference.class
+com/notification/service/consumer/NotificationEventConsumer.class
+com/notification/service/store/InMemoryStore.class
+com/notification/service/controller/NotificationController.class
+com/notification/service/NotificationServiceApplication.class
+com/notification/service/model/Notification.class
